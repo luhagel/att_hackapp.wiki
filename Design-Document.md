@@ -18,10 +18,10 @@
 The goal of the app is to connect a human in need of a common service or emergency with a service provider available in the area to complete such service.
 
 #### Audience
-The general public needing to complete some maintenance, repair service, or emergency help at their current location.
+The general public needing to complete some maintenance task, repair service, or emergency assistance at their current location.
 
 #### Experience
-User example:
+User example:  
 A person has a clogged sink and does not have the necessary tools or skills to perform the task on their own. They will be able to open the app and quickly search for their specific need. The filtered list will display available service providers nearby. To accept their service the user will contact via text message. The service provider will be a suitable person that will be able to solve the problem promptly.
 
 
