@@ -1,0 +1,54 @@
+## Table of Contents
+  * [App Design](#app-design)
+    * [Objective](#objective)
+    * [Audience](#audience)
+    * [Experience](#experience)
+  * [Technical](#technical)
+    * [Screens](#Screens)
+    * [External services](#external-services)
+    * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
+  * [MVP Milestones](#mvp-milestones)
+    * [Time 1](#time-1)
+
+---
+
+### App Design
+
+#### Objective
+[explain the goal of the app]
+
+#### Audience
+[who is this app targeting?]
+
+#### Experience
+[how will your users interact with this app?]
+
+[Back to top ^](#)
+
+---
+
+### Technical
+
+#### Screens
+* [list the different screens used in the app]
+
+#### External services
+* [list which APIs or external services will your app use?]
+
+#### Views, View Controllers, and other Classes
+* Views
+  * [list all views you will need]
+* View Controllers
+  * [list all view controllers you will need]
+* Other Classes
+  * [list any other classes you will need]
+
+#### Data models
+* [list all Parse data models your app will need]
+
+[Back to top ^](#)
+
+---
+
+### MVP Milestones
+[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
