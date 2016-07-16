@@ -32,10 +32,13 @@ A person has a clogged sink and does not have the necessary tools or skills to p
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+Splash View - Welcoming screen
+Table View controller - 
+Detail View
 
 #### External services
-* [list which APIs or external services will your app use?]
+[AT&T API Platform IAM SDK for iOS](https://github.com/attdevsupport/att-iam-ios)
+
 
 #### Views, View Controllers, and other Classes
 * Views
