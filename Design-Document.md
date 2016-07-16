@@ -37,7 +37,7 @@ Table View controller
 Detail View  
 
 #### External services
-[AT&T API Platform IAM SDK for iOS](https://github.com/attdevsupport/att-iam-ios)
+[AT&T API Platform IAM SDK for iOS](https://github.com/attdevsupport/att-iam-ios)  
 [Firebase](https://www.firebase.com)
 
 #### Views, View Controllers, and other Classes
