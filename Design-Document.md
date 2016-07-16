@@ -22,7 +22,7 @@ The general public needing to complete some maintenance, repair service, or emer
 
 #### Experience
 User example:
-Person has a clogged sink, and they will open the app and search for an emergency need and be able to send a text message a suitable person that will be able to solve the problem promptly. The service provider will be in the area so they will be able to arrive promptly. 
+A person has a clogged sink and does not have the necessary tools or skills to perform the task on their own. They will be able to open the app and quickly search for their specific need. The filtered list will display available service providers nearby. To accept their service the user will contact via text message. The service provider will be a suitable person that will be able to solve the problem promptly.
 
 
 [Back to top ^](#)
