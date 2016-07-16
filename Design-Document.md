@@ -15,13 +15,15 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+The goal of the app is to connect a human in need of a common service or emergency with a service provider available in the area to complete such service.
 
 #### Audience
-[who is this app targeting?]
+The general public needing to complete some maintenance, repair service, or emergency help at their current location.
 
 #### Experience
-[how will your users interact with this app?]
+User example:
+Person has a clogged sink, and they will open the app and search for an emergency need and be able to send a text message a suitable person that will be able to solve the problem promptly. The service provider will be in the area so they will be able to arrive promptly. 
+
 
 [Back to top ^](#)
 
