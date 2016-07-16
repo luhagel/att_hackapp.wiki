@@ -32,9 +32,9 @@ A person has a clogged sink and does not have the necessary tools or skills to p
 ### Technical
 
 #### Screens
-Splash View - Welcoming screen
-Table View controller - 
-Detail View
+Splash View - Welcoming screen  
+Table View controller  
+Detail View  
 
 #### External services
 [AT&T API Platform IAM SDK for iOS](https://github.com/attdevsupport/att-iam-ios)
